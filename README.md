@@ -1,8 +1,24 @@
-# LLM Evals Dashboard
-Admin panel for AI quality. Store prompts, compare outputs, score quality, run eval suites.
+# README
 
-## Stack
-Rails 7 API + React/Vite frontend + Sidekiq + PostgreSQL
+This README would normally document whatever steps are necessary to get the
+application up and running.
 
-## Quick start
-See SETUP.md
+Things you may want to cover:
+
+* Ruby version
+
+* System dependencies
+
+* Configuration
+
+* Database creation
+
+* Database initialization
+
+* How to run the test suite
+
+* Services (job queues, cache servers, search engines, etc.)
+
+* Deployment instructions
+
+* ...
