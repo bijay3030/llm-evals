@@ -21,7 +21,7 @@ gem "rack-cors"
 
 group :development, :test do
   gem "dotenv-rails"
-  gem "rspec-rails", "~> 6.0"
+  gem "rspec-rails", "~> 8.0"
   gem "factory_bot_rails"
   gem "faker"
 end
