@@ -10,7 +10,7 @@ gem "bootsnap", require: false
 gem "anthropic", "~> 0.3"
 
 # Background jobs
-gem "sidekiq", "~> 7.0"
+gem "sidekiq", "~> 8.1"
 gem "redis", "~> 5.0"
 
 # Frontend integration
