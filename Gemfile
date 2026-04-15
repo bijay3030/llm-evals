@@ -7,7 +7,7 @@ gem "puma", ">= 5.0"
 gem "bootsnap", require: false
 
 # AI
-gem "anthropic", "~> 0.3"
+gem "anthropic", "~> 1.34"
 
 # Background jobs
 gem "sidekiq", "~> 7.0"
